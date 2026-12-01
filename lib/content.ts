@@ -29,7 +29,7 @@ export const PROJECTS: Project[] = [
     itch: "Agents install third-party skills on trust. Blocklists only know yesterday's villains.",
     trick: "Treat accounts, domains, IPs and payloads as a graph. The closer a skill sits to known malware, the harder the door.",
     receipt: { value: "92%", label: "of hidden malware caught, where a plain blocklist caught none" },
-    stack: ["FastAPI", "FalkorDB", "React", "Cytoscape.js", "MCP"],
+    stack: ["FastAPI", "FalkorDB", "React", "MCP"],
     repo: "https://github.com/ayeshamashiat/Bouncer",
   },
   {
@@ -39,7 +39,7 @@ export const PROJECTS: Project[] = [
     itch: "Doomscrolling doesn't stop when an app politely asks.",
     trick: "A small fine-tuned model lives on the phone and plays a disappointed mother. The app locks until a photo proves you saw sky and grass.",
     receipt: { value: "0", label: "internet permissions: the whole thing runs offline" },
-    stack: ["Kotlin", "llama.cpp", "LoRA", "GGUF", "ML Kit"],
+    stack: ["Python", "Qwen3.5-4B", "LoRA", "GGUF", "llama.cpp", "Android NDK/JNI", "ML Kit"],
     repo: "https://github.com/ayeshamashiat/Touch-Grass-Babu",
     live: "https://touch-grass-babu.onrender.com",
   },
@@ -106,12 +106,12 @@ export const EXPERIENCE: Role[] = [
 ];
 
 export const TOOLBOX = [
-  { name: "Languages", items: ["Python", "JavaScript", "TypeScript", "SQL", "Java", "Kotlin", "C++"] },
-  { name: "Backend", items: ["FastAPI", "Node.js", "Express", "NestJS", "Flask", "SQLAlchemy"] },
+  { name: "Languages", items: ["Python", "JavaScript", "TypeScript", "SQL", "Java", "C++"] },
+  { name: "Backend", items: ["FastAPI", "Node.js", "Express", "SQLAlchemy"] },
   { name: "Data", items: ["PostgreSQL", "MongoDB", "MySQL", "ChromaDB", "FalkorDB"] },
-  { name: "ML & AI", items: ["NumPy", "scikit-learn", "spaCy", "Sentence Transformers", "llama.cpp", "LoRA"] },
-  { name: "Ship it", items: ["Docker", "AWS", "Nginx", "GitHub Actions", "Git"] },
-  { name: "Frontend", items: ["React", "Next.js", "Tailwind", "Cytoscape.js"] },
+  { name: "ML & AI", items: ["NumPy", "scikit-learn", "spaCy", "Sentence Transformers", "llama.cpp", "LoRA", "Gemma", "Qwen"] },
+  { name: "Ship it", items: ["Docker", "AWS", "Nginx", "Git"] },
+  { name: "Frontend", items: ["React", "Next.js", "Tailwind"] },
 ];
 
 export const PODIUM = [

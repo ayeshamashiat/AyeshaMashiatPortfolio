@@ -91,8 +91,8 @@ export const EXPERIENCE: Role[] = [
     when: "Sep 2026 – Present",
     where: "Dhaka",
     bullets: [
-      "Interning in the ESD Division, contributing to the Smart ECRM project for Smart Cambodia.",
-      "Gaining hands-on experience in software engineering and real-world business applications under a Lead Software Engineer.",
+      "Contributing to the Smart eCRM project for Smart Cambodia in the AI and Automation Team, developing and shipping features for a Change Request (CR).",
+      "Performed QA for Lenden, a leading mobile financial service (MFS) in Bangladesh, writing test cases to validate its functionality and catch defects.",
     ],
   },
   {
@@ -159,7 +159,7 @@ export const JOURNEY: JourneyStop[] = [
     kind: "work",
     when: "Sep 2026 – Present",
     title: "RedDot Digital Limited",
-    detail: "Software Engineering Intern in the ESD Division, on the Smart ECRM project for Smart Cambodia, under a Lead Software Engineer.",
+    detail: "Software Engineering Intern in the AI and Automation Team: shipping features for a Change Request on Smart eCRM for Smart Cambodia, and working in QA for Lenden, a leading mobile financial service (MFS) in Bangladesh.",
     current: true,
   },
 ];

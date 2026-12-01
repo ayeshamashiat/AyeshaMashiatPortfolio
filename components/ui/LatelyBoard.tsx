@@ -91,7 +91,10 @@ export function LatelyBoard({ arrivals }: { arrivals: Arrival[] }) {
           <p className="kicker">{t("In brief: at work", "সংক্ষেপে: কাজে")}</p>
           <p className="mt-1 font-display text-xl font-black">RedDot Digital</p>
           <p className="mt-1 text-[0.95rem] text-muted-foreground">
-            {t("Smart ECRM for Smart Cambodia, in the ESD Division. Software Engineering Intern since Sep 2026.", "স্মার্ট কম্বোডিয়ার জন্য Smart ECRM, ESD বিভাগে। সেপ্টেম্বর ২০২৬ থেকে সফটওয়্যার ইঞ্জিনিয়ারিং ইন্টার্ন।")}
+            {t(
+              "Smart eCRM for Smart Cambodia in the AI and Automation Team, plus QA for Lenden, a leading mobile financial service (MFS) in Bangladesh. Software Engineering Intern since Sep 2026.",
+              "এআই ও অটোমেশন টিমে স্মার্ট কম্বোডিয়ার জন্য Smart eCRM, সাথে বাংলাদেশের শীর্ষস্থানীয় মোবাইল ফিনান্সিয়াল সার্ভিস (MFS) Lenden-এর QA। সেপ্টেম্বর ২০২৬ থেকে সফটওয়্যার ইঞ্জিনিয়ারিং ইন্টার্ন।",
+            )}
           </p>
         </div>
         {reading.length > 0 && (

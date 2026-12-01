@@ -14,12 +14,13 @@ const FILTERS: { id: "all" | JourneyKind; en: string; bn: string }[] = [
   { id: "work", en: "Work", bn: "কাজ" },
 ];
 
-/** A dated chronology: study, hackathons and work, oldest first. */
+/** A dated chronology: study, hackathons and work, newest first. */
 export function JourneySection() {
   const [filter, setFilter] = useState<"all" | JourneyKind>("all");
   const [cert, setCert] = useState<string | null>(null);
   const { t } = useLang();
-  const stops = JOURNEY.filter((s) => filter === "all" || s.kind === filter);
+  // JOURNEY is kept oldest first; the page reads from today backwards.
+  const stops = [...JOURNEY].reverse().filter((s) => filter === "all" || s.kind === filter);
 
   return (
     <section id="journey" className="border-y border-foreground bg-card-bg/60">

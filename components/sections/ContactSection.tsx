@@ -4,7 +4,8 @@ import { useState } from "react";
 import { ArrowUpRight, Dices, Mail } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { CONTACT_EMAIL, LINKS, STARTERS } from "@/lib/content";
+import { EmailLine } from "@/components/ui/EmailLine";
+import { CONTACT_EMAIL, LINKS, RESEARCH_EMAIL, STARTERS } from "@/lib/content";
 import { useLang } from "@/lib/i18n";
 
 const SOCIALS = [
@@ -102,6 +103,20 @@ export function ContactSection() {
         </AnimatedSection>
 
         <AnimatedSection delay={0.15}>
+          <h3 className="kicker mb-2 border-b border-foreground pb-2">{t("Email", "ইমেইল")}</h3>
+          <dl className="mb-10">
+            <div className="border-b border-foreground/40 py-3">
+              <dt className="font-display text-xl font-bold">{t("Research", "গবেষণা")}</dt>
+              <dd className="mt-0.5 text-sm italic text-muted-foreground">{t("assistantships, collaborations, grad school", "রিসার্চ অ্যাসিস্ট্যান্টশিপ, যৌথ কাজ, উচ্চশিক্ষা")}</dd>
+              <dd className="mt-2"><EmailLine email={RESEARCH_EMAIL} /></dd>
+            </div>
+            <div className="border-b border-foreground/40 py-3">
+              <dt className="font-display text-xl font-bold">{t("Everything else", "অন্য সবকিছু")}</dt>
+              <dd className="mt-0.5 text-sm italic text-muted-foreground">{t("jobs, projects, or just saying hi", "চাকরি, প্রজেক্ট, বা শুধু হাই বলতে")}</dd>
+              <dd className="mt-2"><EmailLine email={CONTACT_EMAIL} /></dd>
+            </div>
+          </dl>
+
           <h3 className="kicker mb-2 border-b border-foreground pb-2">{t("Elsewhere", "অন্যত্র")}</h3>
           <ul>
             {SOCIALS.map((s) => (

@@ -2,7 +2,8 @@
 
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { INTERESTS } from "@/lib/content";
+import { EmailLine } from "@/components/ui/EmailLine";
+import { INTERESTS, RESEARCH_EMAIL } from "@/lib/content";
 import { useLang } from "@/lib/i18n";
 
 /** Opens a story on the Projects page (ProjectsSection listens for this). */
@@ -16,16 +17,7 @@ export function ResearchSection() {
     <section id="research" className="mx-auto max-w-6xl px-6 py-16 md:px-12 lg:px-24">
       <SectionHeading index="03" title="Research Interests" bn="গবেষণার আগ্রহ" />
 
-      <AnimatedSection>
-        <p className="max-w-3xl text-lg italic leading-relaxed">
-          {t(
-            "Most of what I build ends up being about AI, and two questions keep coming back. These are what I'd like to dig into properly.",
-            "যা-ই বানাই, শেষমেশ সেটা এআই নিয়েই হয়ে যায়, আর দুটো প্রশ্ন বারবার ফিরে আসে। এগুলো নিয়েই আমি আরও গভীরে কাজ করতে চাই।",
-          )}
-        </p>
-      </AnimatedSection>
-
-      <div className="mt-10 grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-0">
+      <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-0">
         {INTERESTS.map((it, i) => (
           <AnimatedSection key={it.id} delay={i * 0.08} className={i > 0 ? "md:border-l md:border-foreground md:pl-10" : "md:pr-10"}>
             <article>
@@ -66,6 +58,22 @@ export function ResearchSection() {
           </AnimatedSection>
         ))}
       </div>
+
+      <AnimatedSection className="mt-12">
+        <aside className="border-[3px] border-double border-foreground p-5">
+          <div>
+            <p className="kicker">{t("Open to", "আগ্রহী")}</p>
+            <p className="mt-1 max-w-2xl font-display text-lg font-bold leading-snug">
+              {t(
+                "Research assistantships, collaborations and grad school in AI security or Bangla NLP, and software roles where I get to build with AI.",
+                "এআই নিরাপত্তা বা বাংলা এনএলপিতে রিসার্চ অ্যাসিস্ট্যান্টশিপ, যৌথ কাজ ও উচ্চশিক্ষা, আর এমন সফটওয়্যার কাজ যেখানে এআই নিয়ে বানানোর সুযোগ আছে।",
+              )}
+            </p>
+            <p className="mt-3 text-sm text-muted-foreground">{t("For research, write to", "গবেষণার জন্য লিখুন")}</p>
+            <EmailLine email={RESEARCH_EMAIL} className="mt-1" />
+          </div>
+        </aside>
+      </AnimatedSection>
     </section>
   );
 }

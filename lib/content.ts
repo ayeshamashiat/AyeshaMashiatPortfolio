@@ -197,6 +197,8 @@ export const PODIUM = [
 
 // Set to a public address to enable the "send by email" option on the contact card.
 export const CONTACT_EMAIL = "ayesha.mashiat019@gmail.com";
+// Research enquiries (assistantships, collaborations, grad school) go here instead.
+export const RESEARCH_EMAIL = "ayeshamashiat@iut-dhaka.edu";
 
 export const STARTERS = [
   "How would you stop a malicious AI skill from ever being installed?",

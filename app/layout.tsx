@@ -15,7 +15,7 @@ const uiBengali = Noto_Sans_Bengali({ variable: "--font-ui-bn", subsets: ["benga
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Ayesha Mashiat | Software Engineering student building with AI",
+  title: "Ayesha Mashiat | Software Engineering student, AI security & Bangla NLP",
   description: "Ayesha Mashiat is a Software Engineering student who builds backend systems and AI tools, interested in AI security and Bangla NLP. Projects: Bouncer, Touch Grass Babu, PetniHunter, AgriSense.",
 };
 

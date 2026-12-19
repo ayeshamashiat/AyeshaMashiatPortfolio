@@ -20,7 +20,7 @@ export function HeroSection({ weather = null }: { weather?: Weather | null }) {
         <AnimatedSection>
           <p className="kicker">{t("Front page", "প্রথম পাতা")}</p>
           <h1 className="mt-2 text-5xl font-black leading-[1.02] tracking-tight md:text-7xl">
-            {t("Software Engineering student who builds with AI", "এআই দিয়ে বানাতে ভালোবাসা সফটওয়্যার ইঞ্জিনিয়ারিং শিক্ষার্থী")}
+            {t("Software Engineering student working on AI security and Bangla NLP", "এআই নিরাপত্তা ও বাংলা এনএলপি নিয়ে কাজ করা সফটওয়্যার ইঞ্জিনিয়ারিং শিক্ষার্থী")}
           </h1>
           <p className="mt-5 border-y border-foreground py-2 font-mono text-xs uppercase tracking-widest">
             {t("By Ayesha Mashiat · Dhaka", "আয়েশা মাশিয়াত · ঢাকা")}

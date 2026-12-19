@@ -11,6 +11,7 @@ import { KeffiyehBand } from "@/components/ui/Keffiyeh";
 const SECTIONS = [
   { en: "Lately", bn: "সাম্প্রতিক", href: "#lately" },
   { en: "Projects", bn: "প্রজেক্ট", href: "#projects" },
+  { en: "Research", bn: "গবেষণা", href: "#research" },
   { en: "Journey", bn: "যাত্রাপথ", href: "#journey" },
   { en: "Skills", bn: "দক্ষতা", href: "#toolbox" },
   { en: "Writing", bn: "লেখালেখি", href: "#writing" },

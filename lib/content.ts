@@ -65,6 +65,80 @@ export const PROJECTS: Project[] = [
   },
 ];
 
+export interface Interest {
+  id: string;
+  title: { en: string; bn: string };
+  question: { en: string; bn: string };
+  body: { en: string; bn: string };
+  /** Optional breakdown of the field, shown under the intro. */
+  areas?: { name: { en: string; bn: string }; text: { en: string; bn: string } }[];
+  /** Optional short summary of her own work, shown above the project links. */
+  work?: { en: string; bn: string };
+  /** Projects from PROJECTS where this question first showed up. */
+  evidence: { project: string; note: { en: string; bn: string } }[];
+}
+
+/** Research interests: the questions her projects keep circling back to. */
+export const INTERESTS: Interest[] = [
+  {
+    id: "agent-security",
+    title: { en: "AI security", bn: "এআই নিরাপত্তা" },
+    question: { en: "How do we keep AI systems, and the people using them, safe?", bn: "এআই সিস্টেম আর এর ব্যবহারকারীদের নিরাপদ রাখব কীভাবে?" },
+    body: {
+      en: "AI is now wired into email, codebases, payments and phones, so it is both a new tool for defenders and a new thing to defend. The field touches three areas I care about:",
+      bn: "এআই এখন ইমেইল, কোডবেস, পেমেন্ট আর ফোনের সাথে জুড়ে গেছে, তাই এটা একদিকে রক্ষকদের নতুন হাতিয়ার, অন্যদিকে রক্ষা করার নতুন জিনিস। এই ক্ষেত্রের তিনটা দিক আমাকে টানে:",
+    },
+    areas: [
+      {
+        name: { en: "Cybersecurity", bn: "সাইবার নিরাপত্তা" },
+        text: {
+          en: "Models and agents open new attack surfaces: prompt injection, poisoned plugins and tools, and agents tricked into acting against their own users.",
+          bn: "মডেল আর এজেন্ট নতুন আক্রমণের পথ খুলে দেয়: প্রম্পট ইনজেকশন, বিষাক্ত প্লাগইন ও টুল, আর এমন এজেন্ট যাকে ধোঁকা দিয়ে নিজের ব্যবহারকারীর বিরুদ্ধেই কাজ করানো যায়।",
+        },
+      },
+      {
+        name: { en: "Data safety", bn: "ডেটার সুরক্ষা" },
+        text: {
+          en: "What a model was trained on, what it can leak back out, and what it is allowed to read or change once it is connected to real systems.",
+          bn: "মডেল কী দিয়ে প্রশিক্ষিত, কী তথ্য সে ফাঁস করে দিতে পারে, আর আসল সিস্টেমে যুক্ত হওয়ার পর সে কী পড়তে বা বদলাতে পারবে।",
+        },
+      },
+      {
+        name: { en: "User privacy", bn: "ব্যবহারকারীর গোপনীয়তা" },
+        text: {
+          en: "People tell AI tools far more than they would type into a search box. Who sees that, where it is stored, and whether it needs to leave the device at all.",
+          bn: "মানুষ এআই টুলকে সার্চ বক্সের চেয়ে অনেক বেশি কথা বলে। সেটা কে দেখে, কোথায় জমা থাকে, আর আদৌ ডিভাইসের বাইরে যাওয়ার দরকার আছে কি না।",
+        },
+      },
+    ],
+    work: {
+      en: "So far I've worked on the defensive side of agents. Bouncer screens third-party skills before an agent installs them: it maps accounts, domains, IPs and payloads as a graph, so a skill sitting close to known malware gets flagged even when no blocklist has seen it yet. Touch Grass Babu is the privacy side in miniature: its model runs entirely on the phone, with no internet permission at all.",
+      bn: "এখন পর্যন্ত আমি কাজ করেছি এজেন্টের রক্ষণের দিকে। বাউন্সার কোনো এজেন্ট থার্ড-পার্টি স্কিল ইনস্টল করার আগেই সেটা যাচাই করে: অ্যাকাউন্ট, ডোমেইন, আইপি আর পেলোডকে একটা গ্রাফে সাজায়, ফলে জানা ম্যালওয়্যারের কাছাকাছি থাকা স্কিল ধরা পড়ে, কোনো ব্লকলিস্টে না থাকলেও। টাচ গ্রাস, বাবু ছোট পরিসরে গোপনীয়তার দিকটা দেখায়: এর মডেল পুরোটাই ফোনে চলে, ইন্টারনেটের কোনো অনুমতিই লাগে না।",
+    },
+    evidence: [
+      { project: "Bouncer", note: { en: "caught 92% of hidden malware a blocklist missed", bn: "ব্লকলিস্ট যা ধরতে পারেনি এমন ৯২% লুকানো ম্যালওয়্যার ধরেছে" } },
+      { project: "Touch Grass, Babu", note: { en: "an on-device model, nothing leaves the phone", bn: "ডিভাইসেই চলা মডেল, ফোনের বাইরে কিছু যায় না" } },
+    ],
+  },
+  {
+    id: "bangla-nlp",
+    title: { en: "Bangla NLP", bn: "বাংলা এনএলপি" },
+    question: { en: "What happens to Bangla in an AI built for English?", bn: "ইংরেজির জন্য বানানো এআই-তে বাংলার জায়গা কোথায়?" },
+    body: {
+      en: "AI research is overwhelmingly done in English: trained on English text, tested on English benchmarks, written up in English papers. Bangla is one of the most spoken languages in the world, yet it gets a sliver of that attention, along with thin data, few benchmarks and models that fill the gaps by making things up. Low-resource languages like Bangla deserve their own space in AI, lest they get lost in a sea of hallucinations and misconstrued information.",
+      bn: "এআই গবেষণার সিংহভাগই হয় ইংরেজিতে: ইংরেজি লেখায় প্রশিক্ষণ, ইংরেজি বেঞ্চমার্কে পরীক্ষা, ইংরেজি পেপারে প্রকাশ। বাংলা পৃথিবীর সবচেয়ে বেশি বলা ভাষাগুলোর একটি, অথচ এর ভাগে জোটে সামান্য মনোযোগ, অল্প ডেটা, হাতেগোনা বেঞ্চমার্ক, আর এমন মডেল যা ফাঁকগুলো ভরে বানিয়ে বানিয়ে। বাংলার মতো কম-রিসোর্সের ভাষাগুলো এআই-তে নিজেদের জায়গা পাওয়ার দাবি রাখে, নইলে হ্যালুসিনেশন আর ভুল তথ্যের সাগরে এরা হারিয়ে যাবে।",
+    },
+    work: {
+      en: "I started by testing how badly it goes. For PetniHunter I invented 929 fake Bangla books, films and writers, and a 4B model believed 96% of them. PetniHunter catches this by checking each claim against Wikidata and Bangla Wikipedia, and refuses when the facts don't line up. AgriSense takes the same caution to farmers: it speaks Bengali by voice and leans on tools for every number, so the model only explains.",
+      bn: "শুরু করেছিলাম অবস্থাটা কতটা খারাপ তা মেপে। পেত্নীহান্টারের জন্য আমি ৯২৯টা কাল্পনিক বাংলা বই, সিনেমা আর লেখক বানিয়েছিলাম, আর একটা ৪বি মডেল তার ৯৬%-ই বিশ্বাস করে বসেছিল। পেত্নীহান্টার প্রতিটা দাবি উইকিডেটা আর বাংলা উইকিপিডিয়ার সাথে মিলিয়ে দেখে, তথ্য না মিললে উত্তর দিতে অস্বীকার করে। এগ্রিসেন্স একই সতর্কতা নিয়ে যায় কৃষকের কাছে: কণ্ঠে বাংলায় কথা বলে, আর প্রতিটা সংখ্যার জন্য টুলের ওপর ভরসা করে, মডেল শুধু বুঝিয়ে বলে।",
+    },
+    evidence: [
+      { project: "PetniHunter", note: { en: "91.9 F-score at catching made-up Bangla facts", bn: "বানানো বাংলা তথ্য ধরায় ৯১.৯ এফ-স্কোর" } },
+      { project: "AgriSense", note: { en: "a Bengali voice agent for smallholder farmers", bn: "ক্ষুদ্র কৃষকদের জন্য বাংলায় কথা বলা এজেন্ট" } },
+    ],
+  },
+];
+
 export const OLDER_WORK = [
   { name: "CareerPilot", note: "RAG career coach", href: "https://github.com/ayeshamashiat/CareerPilor_CodeSprint" },
   { name: "Jobscape", note: "recruitment backend", href: "https://github.com/ayeshamashiat/Jobscape_Backend" },

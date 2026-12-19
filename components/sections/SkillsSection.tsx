@@ -23,7 +23,7 @@ export function SkillsSection() {
   return (
     <section id="toolbox" className="mx-auto max-w-6xl px-6 py-16 md:px-12 lg:px-24">
       <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
-        <SectionHeading index="04" title="Skills" bn="দক্ষতা" />
+        <SectionHeading index="05" title="Skills" bn="দক্ষতা" />
         <AnimatedSection className="mb-10 w-full max-w-[260px]">
           <label className="flex items-center gap-2 border border-foreground bg-card-bg px-3 py-2">
             <Search className="h-4 w-4 shrink-0" aria-hidden />

@@ -46,7 +46,7 @@ export function ContactSection() {
 
   return (
     <section id="contact" className="mx-auto max-w-6xl px-6 pb-16 pt-16 md:px-12 lg:px-24">
-      <SectionHeading index="07" title="Contact" bn="যোগাযোগ" />
+      <SectionHeading index="08" title="Contact" bn="যোগাযোগ" />
 
       <div className="grid grid-cols-1 items-start gap-14 lg:grid-cols-2">
         <AnimatedSection>

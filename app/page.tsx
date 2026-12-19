@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { LatelySection } from "@/components/sections/LatelySection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { ResearchSection } from "@/components/sections/ResearchSection";
 import { JourneySection } from "@/components/sections/JourneySection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { WritingSection } from "@/components/sections/WritingSection";
@@ -30,6 +31,7 @@ export default async function Home() {
       <HeroSection weather={weather} />
       <LatelySection arrivals={arrivals} />
       <ProjectsSection />
+      <ResearchSection />
       <JourneySection />
       <SkillsSection />
       <WritingSection />

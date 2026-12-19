@@ -28,6 +28,7 @@ export function CommandPalette({ hasCv, show, onClose }: { hasCv: boolean; show:
     () => [
       { id: "lately", en: "Lately (what I'm building)", bn: "সাম্প্রতিক কাজ", run: go("lately") },
       { id: "projects", en: "Projects", bn: "প্রজেক্ট", run: go("projects") },
+      { id: "research", en: "Research interests", bn: "গবেষণার আগ্রহ", run: go("research") },
       { id: "journey", en: "Journey (work and hackathons)", bn: "যাত্রাপথ (কাজ ও হ্যাকাথন)", run: go("journey") },
       { id: "skills", en: "Skills", bn: "দক্ষতা", run: go("toolbox") },
       { id: "writing", en: "Technical writing", bn: "টেকনিক্যাল লেখা", run: go("writing") },

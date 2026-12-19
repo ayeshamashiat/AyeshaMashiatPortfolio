@@ -10,8 +10,8 @@ import { useLang } from "@/lib/i18n";
 export function HeroSection({ weather = null }: { weather?: Weather | null }) {
   const { t } = useLang();
   const intro = t(
-    "I am Ayesha Mashiat, a senior year Software Engineering student at IUT in Dhaka. I build backend software and I am currently interning at RedDot Digital as a SWE intern. I like hackathons (some would say I am addicted to them). Outside of code I read a lot, drink far too much cha and am currently hyperfixating on history rabbitholes.",
-    "আমি আয়েশা মাশিয়াত, ঢাকায় আইইউটি-তে সফটওয়্যার ইঞ্জিনিয়ারিংয়ের শেষ বর্ষে পড়ছি। ব্যাকএন্ড সফটওয়্যার বানাই, এখন রেডডট ডিজিটালে এসডব্লিউই ইন্টার্ন হিসেবে কাজ করছি। হ্যাকাথন আমার খুব প্রিয় (কেউ কেউ বলবে নেশা)। কোডের বাইরে প্রচুর বই পড়ি, প্রচুর চা খাই, আর আজকাল ইতিহাসের র‍্যাবিট হোলে মজে আছি।",
+    "I am Ayesha Mashiat, a senior year Software Engineering student at IUT in Dhaka. I build backend systems and AI tools (LLM apps, agents and small fine-tuned models) and I am currently interning at RedDot Digital as a SWE intern. I like hackathons (some would say I am addicted to them). Outside of code I read a lot, drink far too much cha and am currently hyperfixating on history rabbitholes.",
+    "আমি আয়েশা মাশিয়াত, ঢাকায় আইইউটি-তে সফটওয়্যার ইঞ্জিনিয়ারিংয়ের শেষ বর্ষে পড়ছি। ব্যাকএন্ড সিস্টেম আর এআই টুল (এলএলএম অ্যাপ, এজেন্ট, ছোট ফাইন-টিউনড মডেল) বানাই, এখন রেডডট ডিজিটালে এসডব্লিউই ইন্টার্ন হিসেবে কাজ করছি। হ্যাকাথন আমার খুব প্রিয় (কেউ কেউ বলবে নেশা)। কোডের বাইরে প্রচুর বই পড়ি, প্রচুর চা খাই, আর আজকাল ইতিহাসের র‍্যাবিট হোলে মজে আছি।",
   );
 
   return (
@@ -20,7 +20,7 @@ export function HeroSection({ weather = null }: { weather?: Weather | null }) {
         <AnimatedSection>
           <p className="kicker">{t("Front page", "প্রথম পাতা")}</p>
           <h1 className="mt-2 text-5xl font-black leading-[1.02] tracking-tight md:text-7xl">
-            {t("Backend developer & Software Engineering student", "ব্যাকএন্ড ডেভেলপার ও সফটওয়্যার ইঞ্জিনিয়ারিং শিক্ষার্থী")}
+            {t("Software Engineering student who builds with AI", "এআই দিয়ে বানাতে ভালোবাসা সফটওয়্যার ইঞ্জিনিয়ারিং শিক্ষার্থী")}
           </h1>
           <p className="mt-5 border-y border-foreground py-2 font-mono text-xs uppercase tracking-widest">
             {t("By Ayesha Mashiat · Dhaka", "আয়েশা মাশিয়াত · ঢাকা")}

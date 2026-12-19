@@ -11,7 +11,7 @@ export function PuzzlesSection() {
   return (
     <section id="puzzles" className="border-y border-foreground bg-card-bg/60">
       <div className="mx-auto max-w-6xl px-6 py-16 md:px-12 lg:px-24">
-        <SectionHeading index="06" title="Puzzles" bn="ধাঁধা" />
+        <SectionHeading index="07" title="Puzzles" bn="ধাঁধা" />
         <AnimatedSection>
           <h3 className="font-display text-2xl font-black md:text-3xl">{t("The mini crossword", "ছোট্ট ক্রসওয়ার্ড")}</h3>
           <div className="mt-5">

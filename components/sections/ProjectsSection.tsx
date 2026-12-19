@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
@@ -14,6 +14,16 @@ export function ProjectsSection() {
   const [active, setActive] = useState(0);
   const { lang, t } = useLang();
   const p = PROJECTS[active];
+
+  // Other sections can open a story by title (see ResearchSection).
+  useEffect(() => {
+    const onOpen = (e: Event) => {
+      const i = PROJECTS.findIndex((proj) => proj.title === (e as CustomEvent<string>).detail);
+      if (i >= 0) setActive(i);
+    };
+    window.addEventListener("open-project", onOpen);
+    return () => window.removeEventListener("open-project", onOpen);
+  }, []);
 
   return (
     <section id="projects" className="mx-auto max-w-6xl px-6 py-16 md:px-12 lg:px-24">

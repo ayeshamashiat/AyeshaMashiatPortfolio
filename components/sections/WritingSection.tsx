@@ -26,7 +26,7 @@ export async function WritingSection() {
 
   return (
     <section id="writing" className="mx-auto max-w-6xl px-6 py-16 md:px-12 lg:px-24">
-      <SectionHeading index="05" title="Technical Writing" bn="টেকনিক্যাল লেখা" />
+      <SectionHeading index="06" title="Technical Writing" bn="টেকনিক্যাল লেখা" />
 
       <div className="grid gap-6 md:grid-cols-3">
         {posts.slice(0, 3).map((p, i) => (

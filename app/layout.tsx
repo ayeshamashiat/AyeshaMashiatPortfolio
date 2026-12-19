@@ -15,8 +15,8 @@ const uiBengali = Noto_Sans_Bengali({ variable: "--font-ui-bn", subsets: ["benga
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Ayesha Mashiat | Backend developer",
-  description: "Ayesha Mashiat builds backend software and is curious about how AI actually works. Projects: Bouncer, Touch Grass Babu, PetniHunter, AgriSense.",
+  title: "Ayesha Mashiat | Software Engineering student building with AI",
+  description: "Ayesha Mashiat is a Software Engineering student who builds backend systems and AI tools, interested in AI security and Bangla NLP. Projects: Bouncer, Touch Grass Babu, PetniHunter, AgriSense.",
 };
 
 export default function RootLayout({

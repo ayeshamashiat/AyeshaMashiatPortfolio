@@ -25,7 +25,7 @@ export function JourneySection() {
   return (
     <section id="journey" className="border-y border-foreground bg-card-bg/60">
       <div className="mx-auto max-w-4xl px-6 py-16 md:px-12">
-        <SectionHeading index="03" title="Journey" bn="যাত্রাপথ" />
+        <SectionHeading index="04" title="Journey" bn="যাত্রাপথ" />
 
         <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter">
           {FILTERS.map((f) => (
